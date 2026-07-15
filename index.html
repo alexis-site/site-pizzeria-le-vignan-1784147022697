@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Pizzeria Le Vigan by ML | Pizzas Artisanales et Généreuses au Vigan</title>
+    <meta name="description" content="Découvrez la Pizzeria Le Vigan by ML au cœur du Vigan (30120). Des pizzas généreuses, des ingrédients de qualité et un accueil chaleureux. Sur place et à emporter.">
+    <meta name="keywords" content="pizzeria le vigan, pizza le vigan, pizzeria by ml, restaurant le vigan, manger pizza vigan, pizza a emporter vigan">
+    <meta name="author" content="Pizzeria Le Vigan by ML">
+    
+    <meta property="og:type" content="restaurant">
+    <meta property="og:title" content="Pizzeria Le Vigan by ML | Pizzas Artisanales au Vigan">
+    <meta property="og:description" content="Des pizzas généreuses, préparées avec passion au cœur du Vigan. Commandez par téléphone au 06 22 61 44 28 !">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:url" content="https://www.pizzerialeviganbyml.fr">
+    
+    <link rel="icon" type="image/png" href="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=32&q=80">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Pizzeria Le Vigan by ML",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+      "telephony": "+33622614428",
+      "telephone": "+33622614428",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "8 Rue du Chef Marceau",
+        "addressLocality": "Le Vigan",
+        "postalCode": "30120",
+        "addressCountry": "FR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.9912",
+        "longitude": "3.6064"
+      },
+      "url": "https://www.pizzerialeviganbyml.fr",
+      "priceRange": "$$",
+      "servesCuisine": "Pizza, Italienne",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "11:30",
+          "closes": "20:00"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "76"
+      }
+    }
+    </script>
+
+    <style>
+        /* --- RESET & VARIABLES --- */
+        :root {
+            --primary: #C62828;      /* Rouge profond italien */
+            --primary-hover: #9E1B1B;
+            --secondary: #2E7D32;    /* Vert italien */
+            --secondary-hover: #1B5E20;
+            --bg-dark: #121212;      /* Noir anthracite */
+            --bg-card: #1A1A1A;
+            --white: #F9F9F9;        /* Blanc cassé */
+            --beige: #F5F2EB;        /* Beige clair chaleureux */
+            --text-dark: #1F1F1F;
+            --text-light: #E0E0E0;
+            --glass: rgba(26, 26, 26, 0.8);
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            --radius: 16px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', 'Montserrat', sans-serif;
+            background-color: var(--white);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- STYLES COMMUNS & SÉMANTIQUE --- */
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+
+        section {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--bg-dark);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-title p {
+            color: #666;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--secondary) 0%, var(--primary) 100%);
+            margin: 20px auto 0;
+            border-radius: 2px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            gap: 10px;
+            font-size: 0.95rem;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(198, 40, 40, 0.3);
+        }
+
+        .btn-primary:hover, .btn-primary:focus {
+            background-color: var(--primary-hover);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(198, 40, 40, 0.5);
+            outline: none;
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+        }
+
+        .btn-secondary:hover, .btn-secondary:focus {
+            background-color: var(--secondary-hover);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(46, 125, 50, 0.5);
+            outline: none;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-outline:hover, .btn-outline:focus {
+            background-color: var(--white);
+            color: var(--bg-dark);
+            transform: translateY(-3px);
+            outline: none;
+        }
+
+        /* --- ANIMATIONS --- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- NAV BAR --- */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: transparent;
+            transition: var(--transition);
+            padding: 20px 0;
+        }
+
+        header.scrolled {
+            background-color: var(--glass);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 12px 0;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: var(--white);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-link {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after, .nav-link:focus::after {
+            width: 100%;
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        /* Hamburger */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+            background: none;
+            border: none;
+            z-index: 1001;
+        }
+
+        .menu-toggle span {
+            display: block;
+            width: 30px;
+            height: 3px;
+            background-color: var(--white);
+            border-radius: 3px;
+            transition: var(--transition);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), 
+                        url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            color: var(--white);
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+            animation: fadeInDown 1s ease;
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 40px;
+            font-weight: 300;
+            color: var(--beige);
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+
+        /* --- WHY US SECTION --- */
+        .why-us {
+            background-color: var(--white);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .why-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: var(--radius);
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .why-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--secondary), var(--primary));
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .why-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+        }
+
+        .why-card:hover::before {
+            opacity: 1;
+        }
+
+        .why-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .why-card h3 {
+            font-size: 1.25rem;
+            color: var(--bg-dark);
+            margin-bottom: 12px;
+        }
+
+        .why-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* --- TESTIMONIALS (REVIEWS) --- */
+        .reviews {
+            background-color: var(--beige);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .reviews-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .rating-summary {
+            margin-bottom: 40px;
+        }
+
+        .rating-stars {
+            color: #FFD700;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .rating-text {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--bg-dark);
+        }
+
+        .testimonial-slider {
+            position: relative;
+            min-height: 200px;
+        }
+
+        .testimonial-slide {
+            display: none;
+            animation: fadeEffect 0.8s ease;
+        }
+
+        .testimonial-slide.active {
+            display: block;
+        }
+
+        .testimonial-slide blockquote {
+            font-style: italic;
+            font-size: 1.4rem;
+            color: var(--bg-dark);
+            margin-bottom: 20px;
+            font-weight: 300;
+            position: relative;
+        }
+
+        .testimonial-slide blockquote::before {
+            content: '“';
+            font-size: 4rem;
+            color: var(--primary);
+            position: absolute;
+            top: -30px;
+            left: -20px;
+            opacity: 0.2;
+        }
+
+        .testimonial-slide .author {
+            font-weight: 700;
+            color: var(--secondary);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+
+        .slider-dots {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #ccc;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .dot.active {
+            background-color: var(--primary);
+            width: 24px;
+            border-radius: 6px;
+        }
+
+        /* --- SERVICES SECTION --- */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 35px;
+        }
+
+        .service-card {
+            background-color: var(--white);
+            border-radius: var(--radius);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            padding: 40px 30px;
+            text-align: center;
+            border: 1px solid rgba(0,0,0,0.03);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .service-icon-wrap {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 25px;
+        }
+
+        .service-card.available .service-icon-wrap {
+            background-color: rgba(46, 125, 50, 0.1);
+            color: var(--secondary);
+        }
+
+        .service-card.unavailable .service-icon-wrap {
+            background-color: rgba(198, 40, 40, 0.1);
+            color: var(--primary);
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--bg-dark);
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .badge {
+            margin-top: auto;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .badge-green {
+            background-color: rgba(46, 125, 50, 0.15);
+            color: var(--secondary);
+        }
+
+        .badge-red {
+            background-color: rgba(198, 40, 40, 0.15);
+            color: var(--primary);
+        }
+
+        /* --- GALLERY SECTION --- */
+        .gallery {
+            background-color: var(--white);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: var(--radius);
+            aspect-ratio: 4/3;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.2));
+            display: flex;
+            align-items: flex-end;
+            padding: 25px;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-overlay h3 {
+            color: var(--white);
+            font-size: 1.2rem;
+            transform: translateY(20px);
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-item:hover .gallery-overlay h3 {
+            transform: translateY(0);
+        }
+
+        /* --- ABOUT & CONTACT (INFO SECTION) --- */
+        .info-section {
+            background-color: var(--beige);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 50px;
+            align-items: stretch;
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            color: #444;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+        .hours-card {
+            background-color: var(--white);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hours-card h3 {
+            font-size: 1.5rem;
+            color: var(--bg-dark);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .hours-card h3 i {
+            color: var(--primary);
+        }
+
+        .time-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            font-size: 1.1rem;
+        }
+
+        .time-row.today {
+            font-weight: 700;
+            color: var(--secondary);
+            border-bottom-color: var(--secondary);
+        }
+
+        .hours-note {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #777;
+            font-style: italic;
+        }
+
+        /* Contact details card */
+        .contact-card {
+            background-color: var(--bg-dark);
+            color: var(--white);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            margin-top: 30px;
+        }
+
+        .contact-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: var(--white);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .contact-info-list {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .contact-info-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+
+        .contact-info-list i {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-top: 5px;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        /* --- MAP SECTION --- */
+        .map-section {
+            padding: 0;
+            max-width: 100%;
+            height: 450px;
+            width: 100%;
+        }
+
+        .map-section iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #0d0d0d;
+            color: #999;
+            padding: 60px 20px 20px;
+            border-top: 4px solid var(--primary);
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand h3 {
+            color: var(--white);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .footer-brand p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .footer-links h4 {
+            color: var(--white);
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #999;
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-icons a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #1a1a1a;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .social-icons a:hover {
+            background-color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-top: 20px;
+            border-top: 1px solid #222;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        /* --- FLOATING BUTTONS --- */
+        .float-btn {
+            position: fixed;
+            bottom: 30px;
+            z-index: 999;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: var(--transition);
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .float-phone {
+            left: 30px;
+            background-color: var(--secondary);
+            border: none;
+        }
+
+        .float-phone:hover {
+            background-color: var(--secondary-hover);
+            transform: scale(1.1);
+        }
+
+        .back-to-top {
+            right: 30px;
+            background-color: var(--primary);
+            opacity: 0;
+            visibility: hidden;
+            border: none;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-5px);
+        }
+
+        /* --- ANIMATION KEYFRAMES --- */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeEffect {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* --- RESPONSIVE DESIGN --- */
+        @media (max-width: 992px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            .hero p {
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                background-color: var(--glass);
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 280px;
+                height: 100vh;
+                background-color: var(--bg-dark);
+                flex-direction: column;
+                justify-content: center;
+                gap: 40px;
+                transition: var(--transition);
+                box-shadow: -10px 0 30px rgba(0,0,0,0.5);
+            }
+
+            .nav-menu.active {
+                right: 0;
+            }
+
+            .nav-menu.active .nav-link {
+                color: var(--white);
+            }
+
+            /* Menu toggle animation to X */
+            .menu-toggle.active span:nth-child(1) {
+                transform: rotate(45deg) translate(6px, 6px);
+            }
+            .menu-toggle.active span:nth-child(2) {
+                opacity: 0;
+            }
+            .menu-toggle.active span:nth-child(3) {
+                transform: rotate(-45deg) translate(6px, -7px);
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="tel:0622614428" class="float-btn float-phone" aria-label="Appeler la pizzeria" title="Appeler maintenant">
+        <i class="fa-solid fa-phone fa-lg"></i>
+    </a>
+
+    <button class="float-btn back-to-top" id="backToTop" aria-label="Retour en haut de page" title="Retour en haut">
+        <i class="fa-solid fa-arrow-up fa-lg"></i>
+    </button>
+
+    <header id="mainHeader">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Accueil Pizzeria Le Vigan by ML">
+                <i class="fa-solid fa-pizza-slice" style="color: var(--primary);"></i> By ML<span>.</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Accueil</a></li>
+                    <li><a href="#a-propos" class="nav-link">À propos</a></li>
+                    <li><a href="#avis" class="nav-link">Avis</a></li>
+                    <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Pizzeria Le Vigan <span>by ML</span></h1>
+            <p>Des pizzas généreuses, préparées avec passion au cœur du Vigan.</p>
+            <div class="hero-buttons">
+                <a href="#galerie" class="btn btn-primary"><i class="fa-solid fa-utensils"></i> Voir la carte</a>
+                <a href="tel:0622614428" class="btn btn-outline"><i class="fa-solid fa-phone"></i> Appeler maintenant</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-us reveal">
+        <div class="section-title">
+            <h2>Notre Savoir-faire</h2>
+            <p>Pourquoi nos clients nous considèrent comme une adresse incontournable.</p>
+        </div>
+        <div class="why-grid">
+            <article class="why-card">
+                <span class="why-icon" role="img" aria-label="Pizza">🍕</span>
+                <h3>Pizzas généreusement garnies</h3>
+                <p>Chez nous, la générosité n'est pas un vain mot. Chaque pizza est un régal copieux.</p>
+            </article>
+            <article class="why-card">
+                <span class="why-icon" role="img" aria-label="Fromage">🧀</span>
+                <h3>Ingrédients de qualité</h3>
+                <p>Une sélection rigoureuse de produits frais pour des saveurs authentiques et uniques.</p>
+            </article>
+            <article class="why-card">
+                <span class="why-icon" role="img" aria-label="Sourire">😊</span>
+                <h3>Accueil chaleureux</h3>
+                <p>Notre équipe vous reçoit toujours avec le sourire, comme à la maison.</p>
+            </article>
+            <article class="why-card">
+                <span class="why-icon" role="img" aria-label="Éclair">⚡</span>
+                <h3>Service rapide</h3>
+                <p>Parce que la faim n'attend pas, nous préparons vos commandes dans les meilleurs délais.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="reviews reveal" id="avis">
+        <div class="reviews-container">
+            <div class="rating-summary">
+                <div class="rating-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="rating-text">4,9 / 5 <span style="font-weight: 300; font-size: 1rem; color: #666;">(Basé sur 76 avis)</span></div>
+            </div>
+
+            <div class="testimonial-slider" id="testimonialSlider">
+                <div class="testimonial-slide active">
+                    <blockquote>"Les meilleures pizzas du Vigan !"</blockquote>
+                    <p class="author">- Client Satisfait</p>
+                </div>
+                <div class="testimonial-slide">
+                    <blockquote>"Accueil chaleureux et service rapide."</blockquote>
+                    <p class="author">- Visiteur Habituel</p>
+                </div>
+                <div class="testimonial-slide">
+                    <blockquote>"Pizzas délicieuses, bien garnies et cuites à la perfection."</blockquote>
+                    <p class="author">- Amateur de Pizza</p>
+                </div>
+                <div class="testimonial-slide">
+                    <blockquote>"Toujours accueillis avec le sourire."</blockquote>
+                    <p class="author">- Client Local</p>
+                </div>
+            </div>
+
+            <div class="slider-dots" id="sliderDots">
+                </div>
+        </div>
+    </section>
+
+    <section class="services reveal" id="services">
+        <div class="section-title">
+            <h2>Nos Services</h2>
+            <p>Savourer nos pizzas n'a jamais été aussi simple, que ce soit chez nous ou chez vous.</p>
+        </div>
+        <div class="services-grid">
+            <article class="service-card available">
+                <div class="service-icon-wrap">
+                    <i class="fa-solid fa-chair"></i>
+                </div>
+                <h3>Repas sur place</h3>
+                <p>Profitez d'une ambiance conviviale et de notre accueil chaleureux en mangeant sur place.</p>
+                <span class="badge badge-green">Disponible</span>
+            </article>
+            <article class="service-card available">
+                <div class="service-icon-wrap">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </div>
+                <h3>Vente à emporter</h3>
+                <p>Commandez par téléphone et récupérez votre pizza brûlante, prête à être dégustée.</p>
+                <span class="badge badge-green">Disponible</span>
+            </article>
+            <article class="service-card unavailable">
+                <div class="service-icon-wrap">
+                    <i class="fa-solid fa-truck"></i>
+                </div>
+                <h3>Livraison à domicile</h3>
+                <p>Ce service est actuellement indisponible. Venez nous rendre visite !</p>
+                <span class="badge badge-red">Indisponible</span>
+            </article>
+        </div>
+    </section>
+
+    <section class="gallery reveal" id="galerie">
+        <div class="section-title">
+            <h2>Notre Galerie culinaire</h2>
+            <p>Un aperçu visuel de nos créations gourmandes faites maison.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img data-src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'%3E%3C/svg%3E" class="lazy" alt="Pizza italienne authentique sortant du four">
+                <div class="gallery-overlay">
+                    <h3>La Classique Italienne</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img data-src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=80" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'%3E%3C/svg%3E" class="lazy" alt="Gros plan sur une pizza avec du fromage fondant">
+                <div class="gallery-overlay">
+                    <h3>Fromage fondant d'exception</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img data-src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=600&q=80" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'%3E%3C/svg%3E" class="lazy" alt="Préparation de la pâte à pizza avec de la farine">
+                <div class="gallery-overlay">
+                    <h3>Pâte Pétrie avec Passion</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img data-src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'%3E%3C/svg%3E" class="lazy" alt="Cuisine conviviale d'un restaurant italien">
+                <div class="gallery-overlay">
+                    <h3>Ambiance Chaleureuse</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img data-src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?auto=format&fit=crop&w=600&q=80" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'%3E%3C/svg%3E" class="lazy" alt="Pizza végétarienne fraîchement cuite">
+                <div class="gallery-overlay">
+                    <h3>Garnitures Fraîches</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img data-src="https://images.unsplash.com/photo-1573821663912-569905455b1c?auto=format&fit=crop&w=600&q=80" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'%3E%3C/svg%3E" class="lazy" alt="Four à bois traditionnel de pizzeria">
+                <div class="gallery-overlay">
+                    <h3>Cuisson Traditionnelle</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section reveal" id="a-propos">
+        <div class="info-grid">
+            <div>
+                <div class="section-title" style="text-align: left; margin-bottom: 30px;">
+                    <h2>À Propos de Nous</h2>
+                </div>
+                <p class="about-text">
+                    Située au cœur du Vigan, <strong>Pizzeria Le Vigan by ML</strong> vous accueille dans une ambiance conviviale pour déguster des pizzas généreuses préparées avec soin. Notre priorité est de vous offrir des produits de qualité, un service rapide et un accueil des plus chaleureux.
+                </p>
+                
+                <div class="contact-card" id="contact">
+                    <h3>Coordonnées</h3>
+                    <ul class="contact-info-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            <div>
+                                <strong>Adresse :</strong><br>
+                                Pizzeria Le Vigan by ML<br>
+                                8 Rue du Chef Marceau<br>
+                                30120 Le Vigan
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                            <div>
+                                <strong>Téléphone :</strong><br>
+                                <a href="tel:0622614428" style="color: var(--white); text-decoration: none; font-weight: 600;">06 22 61 44 28</a>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="contact-buttons">
+                        <a href="https://maps.google.com/?q=Pizzeria+Le+Vigan+by+ML+8+Rue+du+Chef+Marceau+30120+Le+Vigan" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fa-solid fa-map"></i> Itinéraire</a>
+                        <a href="tel:0622614428" class="btn btn-primary"><i class="fa-solid fa-phone"></i> Appeler</a>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <div class="hours-card">
+                    <h3><i class="fa-regular fa-clock"></i> Horaires d'Ouverture</h3>
+                    <div class="time-row today">
+                        <span>Aujourd'hui</span>
+                        <span>11h30 - 20h00</span>
+                    </div>
+                    <div class="time-row">
+                        <span>Lundi</span>
+                        <span>11h30 - 20h00</span>
+                    </div>
+                    <div class="time-row">
+                        <span>Mardi</span>
+                        <span>11h30 - 20h00</span>
+                    </div>
+                    <div class="time-row">
+                        <span>Mercredi</span>
+                        <span>11h30 - 20h00</span>
+                    </div>
+                    <div class="time-row">
+                        <span>Jeudi</span>
+                        <span>11h30 - 20h00</span>
+                    </div>
+                    <div class="time-row">
+                        <span>Vendredi</span>
+                        <span>11h30 - 20h00</span>
+                    </div>
+                    <div class="time-row">
+                        <span>Samedi</span>
+                        <span>11h30 - 20h00</span>
+                    </div>
+                    <div class="time-row">
+                        <span>Dimanche</span>
+                        <span>11h30 - 20h00</span>
+                    </div>
+                    <p class="hours-note">
+                        ⚠️ Fermé certains jours selon les horaires affichés sur Google. N'hésitez pas à nous appeler avant de vous déplacer !
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section" aria-label="Carte de localisation du restaurant">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2861.921609139265!2d3.6042111!3d43.9912!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12b3979b00000001%3A0x67db2ccb8ec125b2!2s8%20Rue%20du%20Chef%20Marceau%2C%2030120%20Le%20Vigan!5e0!3m2!1sfr!2sfr!4v1680000000000!5m2!1sfr!2sfr" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Emplacement de la Pizzeria Le Vigan by ML sur Google Maps">
+        </iframe>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Pizzeria Le Vigan by ML</h3>
+                <p>Des moments de partage et de pure gourmandise à travers des pizzas généreuses conçues de manière artisanale.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook de la pizzeria"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram de la pizzeria"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Plan du site</h4>
+                <ul>
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#a-propos">À propos</a></li>
+                    <li><a href="#avis">Avis clients</a></li>
+                    <li><a href="#galerie">Galerie</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact & Accès</h4>
+                <p style="font-size: 0.95rem; margin-bottom: 8px;"><i class="fa-solid fa-location-dot" style="margin-right: 8px;"></i> 8 Rue du Chef Marceau, 30120 Le Vigan</p>
+                <p style="font-size: 0.95rem;"><i class="fa-solid fa-phone" style="margin-right: 8px;"></i> <a href="tel:0622614428" style="color:#999; text-decoration:none;">06 22 61 44 28</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pizzeria Le Vigan by ML. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            /* --- HEADER SCROLL EFFECT --- */
+            const header = document.getElementById('mainHeader');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            /* --- MOBILE MENU TOGGLE --- */
+            const menuToggle = document.getElementById('menuToggle');
+            const navMenu = document.getElementById('navMenu');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            const toggleMenu = () => {
+                menuToggle.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            };
+
+            menuToggle.addEventListener('click', toggleMenu);
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    menuToggle.classList.remove('active');
+                    navMenu.classList.remove('active');
+                });
+            });
+
+            /* --- REVEAL ANIMATIONS ON SCROLL --- */
+            const reveals = document.querySelectorAll('.reveal');
+            const revealOnScroll = () => {
+                const triggerBottom = window.innerHeight * 0.85;
+                reveals.forEach(reveal => {
+                    const revealTop = reveal.getBoundingClientRect().top;
+                    if (revealTop < triggerBottom) {
+                        reveal.classList.add('active');
+                    }
+                });
+            };
+            window.addEventListener('scroll', revealOnScroll);
+            revealOnScroll(); // Trigger initialement au chargement
+
+            /* --- BACK TO TOP BUTTON --- */
+            const backToTopBtn = document.getElementById('backToTop');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 500) {
+                    backToTopBtn.classList.add('show');
+                } else {
+                    backToTopBtn.classList.remove('show');
+                }
+            });
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            /* --- LAZY LOADING FOR GALLERY --- */
+            const lazyImages = document.querySelectorAll('img.lazy');
+            if ('IntersectionObserver' in window) {
+                const imageObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const image = entry.target;
+                            image.src = image.dataset.src;
+                            image.classList.remove('lazy');
+                            imageObserver.unobserve(image);
+                        }
+                    });
+                });
+                lazyImages.forEach(image => imageObserver.observe(image));
+            } else {
+                // Fallback pour navigateurs plus anciens
+                lazyImages.forEach(image => image.src = image.dataset.src);
+            }
+
+            /* --- TESTIMONIALS SLIDER --- */
+            const slides = document.querySelectorAll('.testimonial-slide');
+            const dotsContainer = document.getElementById('sliderDots');
+            let currentSlide = 0;
+            let slideInterval;
+
+            // Création dynamique des indicateurs (dots)
+            slides.forEach((_, index) => {
+                const dot = document.createElement('button');
+                dot.classList.add('dot');
+                if (index === 0) dot.classList.add('active');
+                dot.setAttribute('aria-label', `Voir le témoignage ${index + 1}`);
+                dot.addEventListener('click', () => goToSlide(index));
+                dotsContainer.appendChild(dot);
+            });
+
+            const dots = document.querySelectorAll('.dot');
+
+            const updateDots = () => {
+                dots.forEach((dot, idx) => {
+                    dot.classList.toggle('active', idx === currentSlide);
+                });
+            };
+
+            const goToSlide = (index) => {
+                slides[currentSlide].classList.remove('active');
+                currentSlide = (index + slides.length) % slides.length;
+                slides[currentSlide].classList.add('active');
+                updateDots();
+                resetTimer();
+            };
+
+            const nextSlide = () => {
+                goToSlide(currentSlide + 1);
+            };
+
+            const resetTimer = () => {
+                clearInterval(slideInterval);
+                slideInterval = setInterval(nextSlide, 4500); // Défilement automatique toutes les 4.5s
+            };
+
+            resetTimer(); // Lancement du timer
+        });
+    </script>
+</body>
+</html>
